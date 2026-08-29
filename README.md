@@ -1,16 +1,26 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**mRoMeNxD/mRoMeNxD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### `mRoMeNxD@github ~ $ ./contributions.sh`
 
-Here are some ideas to get you started:
+<img src="./contrib-heatmap.svg" width="860" alt="Animated contribution heatmap"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br><br>
+
+### `mRoMeNxD@github ~ $ whoami`
+
+<table>
+<tr>
+<td valign="top">
+<img src="./ascii-portrait.svg" width="370" alt="Animated ASCII cat portrait"/>
+</td>
+<td valign="top">
+<img src="./info-card.svg" width="490" alt="Niteen information card"/>
+</td>
+</tr>
+</table>
+
+<br>
+
+`building things • figuring things out • staying consistent`
+
+</div>

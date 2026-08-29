@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="360" viewBox="0 0 520 360">
+<rect width="520" height="360" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect x="0" y="0" width="520" height="42" rx="12" fill="#161b22"/>
+<circle cx="20" cy="21" r="5" fill="#484f58"/>
+<circle cx="38" cy="21" r="5" fill="#484f58"/>
+<circle cx="56" cy="21" r="5" fill="#484f58"/>
+<text x="78" y="27" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13">mRoMeNxD@github — whoami</text>
+
+<g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14">
+<text x="28" y="78" fill="#58a6ff">Niteen</text>
+<text x="28" y="102" fill="#8b949e">I love what I do.</text>
+
+<text x="28" y="140" fill="#8b949e">location</text>
+<text x="150" y="140" fill="#c9d1d9">India</text>
+
+<text x="28" y="168" fill="#8b949e">focus</text>
+<text x="150" y="168" fill="#c9d1d9">Web · UI/UX · Automation</text>
+
+<text x="150" y="190" fill="#c9d1d9">Problem Solving · Research</text>
+
+<text x="28" y="228" fill="#8b949e">building</text>
+<text x="150" y="228" fill="#c9d1d9">self portfolio</text>
+
+<text x="28" y="266" fill="#8b949e">interests</text>
+<text x="150" y="266" fill="#c9d1d9">coding · gaming · finance</text>
+<text x="150" y="288" fill="#c9d1d9">crypto · curiosity · consistency</text>
+
+<text x="28" y="326" fill="#8b949e">email</text>
+<text x="150" y="326" fill="#58a6ff">mromenxd@hotmail.com</text>
+</g>
+</svg>
